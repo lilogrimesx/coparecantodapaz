@@ -1,0 +1,131 @@
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* CORPO DO SITE */
+body{
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg,#0f172a,#1e293b);
+    color:white;
+    line-height:1.6;
+}
+
+/* HEADER */
+header{
+    background:#020617;
+    padding:20px 40px;
+    border-bottom:3px solid #38bdf8;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-direction:column;
+    position:relative;
+}
+
+/* LOGO */
+.logo{
+    position:absolute;
+    left:30px;
+    top:15px;
+}
+
+.logo img{
+    height:70px;
+}
+
+/* TITULO */
+header h1{
+    font-size:40px;
+    margin-bottom:5px;
+}
+
+header p{
+    color:#94a3b8;
+}
+
+/* BOTÃO INSTAGRAM */
+.botao-instagram{
+    margin-top:15px;
+    padding:12px 25px;
+    background:#E1306C;
+    border-radius:8px;
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.botao-instagram:hover{
+    background:#d3c6cb;
+    transform:scale(1.05);
+}
+
+/* CONTEÚDO */
+main{
+    max-width:1000px;
+    margin:auto;
+    padding:40px 20px;
+}
+
+/* SEÇÕES */
+section{
+    background:#020617;
+    padding:25px;
+    margin-bottom:30px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.4);
+    transition:0.3s;
+}
+
+section:hover{
+    transform:translateY(-3px);
+}
+
+/* TITULOS DAS SEÇÕES */
+h2{
+    color:#38bdf8;
+    margin-bottom:10px;
+}
+
+/* IMAGENS */
+section img{
+    width:100%;
+    max-width:500px;
+    margin-top:15px;
+    border-radius:10px;
+    border:2px solid #38bdf8;
+}
+
+/* FOOTER */
+footer{
+    background:#020617;
+    text-align:center;
+    padding:25px;
+    border-top:3px solid #38bdf8;
+    margin-top:40px;
+}
+
+footer p{
+    color:#94a3b8;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width:768px){
+
+.logo{
+    position:static;
+    margin-bottom:10px;
+}
+
+header{
+    text-align:center;
+}
+
+header h1{
+    font-size:28px;
+}
+
+}
